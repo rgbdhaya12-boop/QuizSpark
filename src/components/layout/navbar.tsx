@@ -9,7 +9,8 @@ import { Button } from "@/components/ui/button";
 const navLinks = [
   { href: "/#features", label: "Features" },
   { href: "/#how-it-works", label: "How It Works" },
-  { href: "/#roles", label: "For Teams & Schools" },
+  { href: "/discover", label: "Discover" },
+  { href: "/dashboard", label: "Host Studio" },
 ];
 
 export function Navbar() {
@@ -49,8 +50,8 @@ export function Navbar() {
             <Link href="/login">Log in</Link>
           </Button>
           <Button variant="gradient" size="sm" asChild>
-            <Link href="/register">
-              Get Started
+            <Link href="/dashboard">
+              Create Room
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </Button>
@@ -95,8 +96,8 @@ export function Navbar() {
                 </Link>
               </Button>
               <Button variant="gradient" className="w-full" asChild>
-                <Link href="/register" onClick={() => setMobileOpen(false)}>
-                  Sign up
+                <Link href="/dashboard" onClick={() => setMobileOpen(false)}>
+                  Create Room
                 </Link>
               </Button>
             </div>

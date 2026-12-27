@@ -28,6 +28,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# local runtime store
+/.data/
+
 # testing
 /coverage
 /playwright-report
